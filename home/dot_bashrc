@@ -99,3 +99,5 @@ export KUBECONFIG=~/.kube/configs/homelab
 export do="--dry-run=client -o yaml"
 
 command -v direnv >/dev/null 2>&1 && eval "$(direnv hook bash)"
+
+eval "$(/home/issam/.local/bin/mise activate bash)" # added by https://mise.run/bash
