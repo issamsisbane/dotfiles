@@ -26,7 +26,7 @@
     "redhat.telemetry.enabled": false,
     "workbench.editor.limit.value": 3,
     "workbench.editor.limit.enabled": true,
-    "workbench.preferredDarkColorTheme": "Manjaro Halcyon Dark",
+    "workbench.preferredDarkColorTheme": "Tokyo Night Storm",
     "workbench.preferredLightColorTheme": "GitHub Light Default",
     "workbench.tree.indent": 16,
     "workbench.view.alwaysShowHeaderActions": true,
@@ -61,7 +61,7 @@
     },
     "material-icon-theme.folders.color": "#42a5f5",
     "material-icon-theme.files.color": "#42a5f5",
-    "workbench.colorTheme": "Manjaro Halcyon Dark",
+    "workbench.colorTheme": "Tokyo Night Storm",
     "workbench.iconTheme": "material-icon-theme",
     "workbench.sideBar.location": "left",
     "remote.SSH.remotePlatform": {
@@ -71,44 +71,203 @@
     "./vscode-heading.css"
     ],
     "editor.tokenColorCustomizations": {
-    "textMateRules": [
-      {
-          "scope": "heading.1.markdown entity.name.section.markdown, heading.1.markdown punctuation.definition.heading.markdown",
-          "settings": {
-              "foreground": "#5199ffad",
-          }
-      },
-      {
-          "scope": "heading.2.markdown entity.name.section.markdown, heading.2.markdown punctuation.definition.heading.markdown",
-          "settings": {
-              "foreground": "#83a4d4",
-          }
-      },
-      {
-          "scope": "heading.3.markdown entity.name.section.markdown, heading.3.markdown punctuation.definition.heading.markdown",
-          "settings": {
-              "foreground": "#2bc0e4",
-          }
-      },
-      {
-          "scope": "heading.4.markdown entity.name.section.markdown, heading.4.markdown punctuation.definition.heading.markdown",
-          "settings": {
-              "foreground": "#1fa2ff",
-          }
-      },
-      {
-          "scope": "heading.5.markdown entity.name.section.markdown, heading.5.markdown punctuation.definition.heading.markdown",
-          "settings": {
-              "foreground": "#ff6e7f",
-          }
-      },
-      {
-          "scope": "heading.6.markdown entity.name.section.markdown, heading.6.markdown punctuation.definition.heading.markdown",
-          "settings": {
-              "foreground": "#9796f0",
-          }
-      }
-    ]
+        "[Tokyo Night Storm]": {
+            "textMateRules": [
+                {
+                    "scope": "comment, punctuation.definition.comment",
+                    "settings": {
+                        "foreground": "#636da6",
+                        "fontStyle": "italic"
+                    }
+                },
+                {
+                    "scope": "keyword, storage.type, storage.modifier, keyword.control",
+                    "settings": {
+                        "foreground": "#86e1fc",
+                        "fontStyle": "italic"
+                    }
+                },
+                {
+                    "scope": "keyword.operator, punctuation.separator, punctuation.terminator",
+                    "settings": {
+                        "foreground": "#89ddff"
+                    }
+                },
+                {
+                    "scope": "string, string.quoted",
+                    "settings": {
+                        "foreground": "#c3e88d"
+                    }
+                },
+                {
+                    "scope": "constant.numeric, constant.language, constant.other, support.constant",
+                    "settings": {
+                        "foreground": "#ff966c"
+                    }
+                },
+                {
+                    "scope": "constant.character.escape",
+                    "settings": {
+                        "foreground": "#c099ff"
+                    }
+                },
+                {
+                    "scope": "entity.name.function, support.function, meta.function-call entity.name.function",
+                    "settings": {
+                        "foreground": "#82aaff"
+                    }
+                },
+                {
+                    "scope": "entity.name.type, entity.name.class, support.type, support.class, entity.other.inherited-class",
+                    "settings": {
+                        "foreground": "#65bcff"
+                    }
+                },
+                {
+                    "scope": "variable, variable.other",
+                    "settings": {
+                        "foreground": "#c8d3f5"
+                    }
+                },
+                {
+                    "scope": "variable.parameter",
+                    "settings": {
+                        "foreground": "#ffc777"
+                    }
+                },
+                {
+                    "scope": "variable.other.property, variable.other.object.property, support.type.property-name, meta.object-literal.key, entity.name.tag.yaml",
+                    "settings": {
+                        "foreground": "#4fd6be"
+                    }
+                },
+                {
+                    "scope": "punctuation.section, meta.brace",
+                    "settings": {
+                        "foreground": "#828bb8"
+                    }
+                },
+                {
+                    "scope": "entity.name.tag",
+                    "settings": {
+                        "foreground": "#c099ff"
+                    }
+                },
+                {
+                    "scope": "entity.other.attribute-name",
+                    "settings": {
+                        "foreground": "#4fd6be"
+                    }
+                },
+                {
+                    "scope": "heading.1.markdown entity.name.section.markdown, heading.1.markdown punctuation.definition.heading.markdown",
+                    "settings": {
+                        "foreground": "#82aaff",
+                        "fontStyle": "bold"
+                    }
+                },
+                {
+                    "scope": "heading.2.markdown entity.name.section.markdown, heading.2.markdown punctuation.definition.heading.markdown",
+                    "settings": {
+                        "foreground": "#ffc777",
+                        "fontStyle": "bold"
+                    }
+                },
+                {
+                    "scope": "heading.3.markdown entity.name.section.markdown, heading.3.markdown punctuation.definition.heading.markdown",
+                    "settings": {
+                        "foreground": "#c3e88d",
+                        "fontStyle": "bold"
+                    }
+                },
+                {
+                    "scope": "heading.4.markdown entity.name.section.markdown, heading.4.markdown punctuation.definition.heading.markdown",
+                    "settings": {
+                        "foreground": "#4fd6be",
+                        "fontStyle": "bold"
+                    }
+                },
+                {
+                    "scope": "heading.5.markdown entity.name.section.markdown, heading.5.markdown punctuation.definition.heading.markdown",
+                    "settings": {
+                        "foreground": "#c099ff",
+                        "fontStyle": "bold"
+                    }
+                },
+                {
+                    "scope": "heading.6.markdown entity.name.section.markdown, heading.6.markdown punctuation.definition.heading.markdown",
+                    "settings": {
+                        "foreground": "#fca7ea",
+                        "fontStyle": "bold"
+                    }
+                },
+                {
+                    "scope": "markup.bold",
+                    "settings": {
+                        "foreground": "#c8d3f5",
+                        "fontStyle": "bold"
+                    }
+                },
+                {
+                    "scope": "markup.italic",
+                    "settings": {
+                        "foreground": "#c8d3f5",
+                        "fontStyle": "italic"
+                    }
+                },
+                {
+                    "scope": "markup.inline.raw, markup.fenced_code.block.markdown",
+                    "settings": {
+                        "foreground": "#c3e88d"
+                    }
+                },
+                {
+                    "scope": "markup.underline.link, string.other.link",
+                    "settings": {
+                        "foreground": "#4fd6be"
+                    }
+                },
+                {
+                    "scope": "punctuation.definition.list.begin.markdown, beginning.punctuation.definition.list.markdown",
+                    "settings": {
+                        "foreground": "#ff966c"
+                    }
+                }
+            ]
+        }
+    },
+    "workbench.colorCustomizations": {
+        "[Tokyo Night Storm]": {
+            "editor.background": "#222436",
+            "editor.foreground": "#c8d3f5",
+            "editor.lineHighlightBackground": "#2f334d",
+            "editor.selectionBackground": "#2d3f76",
+            "editor.findMatchBackground": "#3e68d7",
+            "editorLineNumber.foreground": "#3b4261",
+            "editorLineNumber.activeForeground": "#ff966c",
+            "editorCursor.foreground": "#c8d3f5",
+            "editorGutter.addedBackground": "#b8db87",
+            "editorGutter.modifiedBackground": "#7ca1f2",
+            "editorGutter.deletedBackground": "#e26a75",
+            "editorError.foreground": "#c53b53",
+            "editorWarning.foreground": "#ffc777",
+            "editorInfo.foreground": "#0db9d7",
+            "sideBar.background": "#1e2030",
+            "sideBar.foreground": "#828bb8",
+            "statusBar.background": "#1e2030",
+            "statusBar.foreground": "#828bb8",
+            "titleBar.activeBackground": "#1e2030",
+            "titleBar.activeForeground": "#828bb8",
+            "tab.activeBackground": "#222436",
+            "tab.inactiveBackground": "#1e2030",
+            "editorGroupHeader.tabsBackground": "#1e2030",
+            "panel.background": "#1e2030",
+            "terminal.background": "#222436",
+            "terminal.foreground": "#c8d3f5",
+            "editorWidget.background": "#1e2030",
+            "list.activeSelectionBackground": "#363c58",
+            "list.hoverBackground": "#2f334d"
+        }
     },
     "markdown.extension.toc.levels": "2..6",
     "workbench.notifications.position": "top-right",
