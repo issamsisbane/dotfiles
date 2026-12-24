@@ -1,13 +1,16 @@
-/* Style pour tous les titres par défaut */
+/* Titres : mêmes couleurs que nvim (tokyonight moon + render-markdown) */
 h1, h2, h3, h4, h5, h6 {
-    color: #9cecfb;
+    font-weight: bold;
+    padding: 0.1em 0.4em;
+    border-bottom: none;
 }
 
-/* Ou spécifiez pour chaque niveau */
-h1 { color: #2b79f7ad; }
-h2 { color: #83a4d4; }
-h3 { color: #2bc0e4; }
-h4 { color: #1fa2ff; }
-h5 { color: #6ed6ff; }
-h6 { color: #A8E6CF; } /* Même couleur que h5 car il n'y avait que 5 couleurs */
+h1 { color: #82aaff; background: #2c314a; }
+h2 { color: #ffc777; background: #38343d; }
+h3 { color: #c3e88d; background: #32383f; }
+h4 { color: #4fd6be; background: #273644; }
+h5 { color: #c099ff; background: #32304a; }
+h6 { color: #fca7ea; background: #383148; }
 
+a { color: #4fd6be; }
+code { color: #82aaff; background: #444a73; }
