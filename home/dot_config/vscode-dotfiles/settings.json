@@ -142,7 +142,7 @@
     "vim.camelCaseMotion.enable": true,
     "vim.easymotion": true,
     "vim.highlightedyank.enable": true,
-    "vim.leader": "\\",
+    "vim.leader": "<space>",
     "material-icon-theme.folders.theme": "specific",
     "material-icon-theme.hidesExplorerArrows": false,
     "glassit.alpha": 220,
@@ -189,12 +189,164 @@
         },
         {
             "before": [
-                "g",
+                "<leader>",
+                "o",
                 "d"
             ],
             "commands": [
                 {
                     "command": "oil-code.toggleDetails"
+                }
+            ]
+        },
+        {
+            "before": [
+                "<leader>",
+                "<leader>"
+            ],
+            "commands": [
+                {
+                    "command": "workbench.action.quickOpen"
+                }
+            ]
+        },
+        {
+            "before": [
+                "<leader>",
+                "/"
+            ],
+            "commands": [
+                {
+                    "command": "workbench.action.findInFiles"
+                }
+            ]
+        },
+        {
+            "before": [
+                "<leader>",
+                "f",
+                "b"
+            ],
+            "commands": [
+                {
+                    "command": "workbench.action.showAllEditors"
+                }
+            ]
+        },
+        {
+            "before": [
+                "<leader>",
+                "f",
+                "r"
+            ],
+            "commands": [
+                {
+                    "command": "workbench.action.openRecent"
+                }
+            ]
+        },
+        {
+            "before": [
+                "<leader>",
+                "f",
+                "c"
+            ],
+            "commands": [
+                {
+                    "command": "workbench.action.selectTheme"
+                }
+            ]
+        },
+        {
+            "before": [
+                "<leader>",
+                "n",
+                "d"
+            ],
+            "commands": [
+                {
+                    "command": "foam-vscode.open-daily-note"
+                }
+            ]
+        },
+        {
+            "before": [
+                "<leader>",
+                "n",
+                "n"
+            ],
+            "commands": [
+                {
+                    "command": "foam-vscode.create-note-from-template"
+                }
+            ]
+        },
+        {
+            "before": [
+                "<leader>",
+                "n",
+                "l"
+            ],
+            "commands": [
+                {
+                    "command": "editor.action.revealDefinition"
+                }
+            ]
+        },
+        {
+            "before": [
+                "<leader>",
+                "r",
+                "n"
+            ],
+            "commands": [
+                {
+                    "command": "editor.action.rename"
+                }
+            ]
+        },
+        {
+            "before": [
+                "<leader>",
+                "t",
+                "m"
+            ],
+            "commands": [
+                {
+                    "command": "markdown.showPreviewToSide"
+                }
+            ]
+        },
+        {
+            "before": [
+                "<leader>",
+                "g",
+                "g"
+            ],
+            "commands": [
+                {
+                    "command": "workbench.view.scm"
+                }
+            ]
+        },
+        {
+            "before": [
+                "g",
+                "r"
+            ],
+            "commands": [
+                {
+                    "command": "editor.action.goToReferences"
+                }
+            ]
+        },
+        {
+            "before": [
+                "K"
+            ],
+            "commands": [
+                {
+                    "command": "editor.action.showHover"
                 }
             ]
         }

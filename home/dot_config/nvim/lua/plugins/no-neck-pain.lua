@@ -1,4 +1,4 @@
--- ~/.config/nvim/lua/plugins/no-neck-pain.lua
+-- centers the buffer like VS Code's "Toggle Centered Layout" -- same config as the host (~/dotfiles)
 return {
   "shortcuts/no-neck-pain.nvim",
   opts = {
