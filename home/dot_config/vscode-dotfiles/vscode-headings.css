@@ -1,16 +1,24 @@
-/* Titres : mêmes couleurs que nvim (tokyonight moon + render-markdown) */
+/* Titres : couleurs de nvim (tokyonight moon) en sombre, tokyonight day en clair.
+   VS Code ajoute la classe vscode-dark / vscode-light / vscode-high-contrast sur le body de l'aperçu. */
 h1, h2, h3, h4, h5, h6 {
     font-weight: bold;
-    padding: 0.1em 0.4em;
     border-bottom: none;
 }
 
-h1 { color: #82aaff; background: #2c314a; }
-h2 { color: #ffc777; background: #38343d; }
-h3 { color: #c3e88d; background: #32383f; }
-h4 { color: #4fd6be; background: #273644; }
-h5 { color: #c099ff; background: #32304a; }
-h6 { color: #fca7ea; background: #383148; }
+.vscode-dark h1 { color: #82aaff; }
+.vscode-dark h2 { color: #ffc777; }
+.vscode-dark h3 { color: #c3e88d; }
+.vscode-dark h4 { color: #4fd6be; }
+.vscode-dark h5 { color: #c099ff; }
+.vscode-dark h6 { color: #fca7ea; }
+.vscode-dark a { color: #4fd6be; }
+.vscode-dark code { color: #82aaff; }
 
-a { color: #4fd6be; }
-code { color: #82aaff; background: #444a73; }
+.vscode-light h1 { color: #2e7de9; }
+.vscode-light h2 { color: #8c6c3e; }
+.vscode-light h3 { color: #587539; }
+.vscode-light h4 { color: #118c74; }
+.vscode-light h5 { color: #9854f1; }
+.vscode-light h6 { color: #d20065; }
+.vscode-light a { color: #118c74; }
+.vscode-light code { color: #2e7de9; }
