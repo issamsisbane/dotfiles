@@ -1,24 +1,13 @@
-/* Titres : couleurs de nvim (tokyonight moon) en sombre, version plus claire en clair.
-   VS Code ajoute la classe vscode-dark / vscode-light / vscode-high-contrast sur le body de l'aperçu. */
+/* Style pour tous les titres par défaut */
 h1, h2, h3, h4, h5, h6 {
-    font-weight: bold;
-    border-bottom: none;
+    color: #9cecfb;
 }
 
-.vscode-dark h1 { color: #82aaff; }
-.vscode-dark h2 { color: #ffc777; }
-.vscode-dark h3 { color: #c3e88d; }
-.vscode-dark h4 { color: #4fd6be; }
-.vscode-dark h5 { color: #c099ff; }
-.vscode-dark h6 { color: #fca7ea; }
-.vscode-dark a { color: #4fd6be; }
-.vscode-dark code { color: #82aaff; }
+/* Ou spécifiez pour chaque niveau */
+h1 { color: #2b79f7ad; }
+h2 { color: #83a4d4; }
+h3 { color: #2bc0e4; }
+h4 { color: #1fa2ff; }
+h5 { color: #6ed6ff; }
+h6 { color: #A8E6CF; } /* Même couleur que h5 car il n'y avait que 5 couleurs */
 
-.vscode-light h1 { color: #5b8def; }
-.vscode-light h2 { color: #c4932a; }
-.vscode-light h3 { color: #6a9f4a; }
-.vscode-light h4 { color: #2fae98; }
-.vscode-light h5 { color: #a47cf2; }
-.vscode-light h6 { color: #e0609e; }
-.vscode-light a { color: #2fae98; }
-.vscode-light code { color: #5b8def; }

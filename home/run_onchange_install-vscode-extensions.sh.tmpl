@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+# Windows-only (Git Bash): install the VS Code extensions listed in extensions.json.
+# run_onchange_: runs again only when the hashes below change.
+# extensions.json: {{ include "dot_config/vscode-dotfiles/extensions.json" | sha256sum }}
+set -u
+
+if ! command -v code >/dev/null 2>&1; then
+  echo "code not found in PATH, skipping VS Code extensions" >&2
+  exit 0
+fi
+
+dir="$HOME/.config/vscode-dotfiles"
+
+for id in $(grep -o '"[A-Za-z0-9-]*\.[A-Za-z0-9.-]*"' "$dir/extensions.json" | tr -d '"'); do
+  code --install-extension "$id" >/dev/null 2>&1 || echo "could not install $id" >&2
+done

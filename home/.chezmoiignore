@@ -17,4 +17,5 @@
 .config/windows-terminal
 .wslconfig
 link-windows-files.sh
+install-vscode-extensions.sh
 {{- end }}
