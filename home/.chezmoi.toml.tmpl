@@ -25,3 +25,9 @@ sourceDir = {{ .chezmoi.sourceDir | quote }}
 
 [data]
     chassis = {{ $chassis | quote }}
+
+{{- /* Windows: run .sh scripts with Git Bash (PowerShell scripts are blocked on some managed laptops) */}}
+{{ if eq .chezmoi.os "windows" -}}
+[interpreters.sh]
+    command = "bash"
+{{ end -}}

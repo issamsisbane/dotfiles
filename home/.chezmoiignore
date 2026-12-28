@@ -16,6 +16,5 @@
 .config/vscode-dotfiles
 .config/windows-terminal
 .wslconfig
-link-vscode-settings.ps1
-link-windows-terminal.ps1
+link-windows-files.sh
 {{- end }}

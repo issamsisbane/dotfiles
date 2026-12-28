@@ -100,4 +100,7 @@ export do="--dry-run=client -o yaml"
 
 command -v direnv >/dev/null 2>&1 && eval "$(direnv hook bash)"
 
-eval "$(/home/issam/.local/bin/mise activate bash)" # added by https://mise.run/bash
+# mise: works on Linux/WSL and Git Bash (where $HOME is C:\Users\...). On Windows,
+# drop mise.exe into ~/.local/bin by hand if PowerShell scripts are blocked.
+[ -d "$HOME/.local/bin" ] && export PATH="$HOME/.local/bin:$PATH"
+command -v mise >/dev/null 2>&1 && eval "$(mise activate bash)"
