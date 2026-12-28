@@ -54,7 +54,7 @@
     {
         "defaults":
         {
-            "colorScheme": "One Dark Pro",
+            "colorScheme": "One Half Dark",
             "experimental.retroTerminalEffect": false,
             "font":
             {
