@@ -157,6 +157,80 @@
                 "settings": {
                     "foreground": "#4fd6be"
                 }
+            },
+            {
+                "scope": "heading.1.markdown entity.name.section.markdown, heading.1.markdown punctuation.definition.heading.markdown",
+                "settings": {
+                    "foreground": "#82aaff",
+                    "fontStyle": "bold"
+                }
+            },
+            {
+                "scope": "heading.2.markdown entity.name.section.markdown, heading.2.markdown punctuation.definition.heading.markdown",
+                "settings": {
+                    "foreground": "#ffc777",
+                    "fontStyle": "bold"
+                }
+            },
+            {
+                "scope": "heading.3.markdown entity.name.section.markdown, heading.3.markdown punctuation.definition.heading.markdown",
+                "settings": {
+                    "foreground": "#c3e88d",
+                    "fontStyle": "bold"
+                }
+            },
+            {
+                "scope": "heading.4.markdown entity.name.section.markdown, heading.4.markdown punctuation.definition.heading.markdown",
+                "settings": {
+                    "foreground": "#4fd6be",
+                    "fontStyle": "bold"
+                }
+            },
+            {
+                "scope": "heading.5.markdown entity.name.section.markdown, heading.5.markdown punctuation.definition.heading.markdown",
+                "settings": {
+                    "foreground": "#c099ff",
+                    "fontStyle": "bold"
+                }
+            },
+            {
+                "scope": "heading.6.markdown entity.name.section.markdown, heading.6.markdown punctuation.definition.heading.markdown",
+                "settings": {
+                    "foreground": "#fca7ea",
+                    "fontStyle": "bold"
+                }
+            },
+            {
+                "scope": "markup.bold",
+                "settings": {
+                    "fontStyle": "bold",
+                    "foreground": "#c8d3f5"
+                }
+            },
+            {
+                "scope": "markup.italic",
+                "settings": {
+                    "fontStyle": "italic",
+                    "foreground": "#c8d3f5"
+                }
+            },
+            {
+                "scope": "markup.inline.raw, markup.fenced_code.block.markdown",
+                "settings": {
+                    "foreground": "#c3e88d"
+                }
+            },
+            {
+                "scope": "markup.underline.link, string.other.link",
+                "settings": {
+                    "foreground": "#4fd6be"
+                }
+            },
+            {
+                "scope": "punctuation.definition.list.begin.markdown, beginning.punctuation.definition.list.markdown",
+                "settings": {
+                    "foreground": "#ff966c"
+                }
             }
         ],
         "[*Light*]": {
@@ -245,6 +319,78 @@
                     "scope": "entity.other.attribute-name",
                     "settings": {
                         "foreground": "#118c74"
+                    }
+                },
+                {
+                    "scope": "heading.1.markdown entity.name.section.markdown, heading.1.markdown punctuation.definition.heading.markdown",
+                    "settings": {
+                        "foreground": "#5b8def",
+                        "fontStyle": "bold"
+                    }
+                },
+                {
+                    "scope": "heading.2.markdown entity.name.section.markdown, heading.2.markdown punctuation.definition.heading.markdown",
+                    "settings": {
+                        "foreground": "#c4932a",
+                        "fontStyle": "bold"
+                    }
+                },
+                {
+                    "scope": "heading.3.markdown entity.name.section.markdown, heading.3.markdown punctuation.definition.heading.markdown",
+                    "settings": {
+                        "foreground": "#6a9f4a",
+                        "fontStyle": "bold"
+                    }
+                },
+                {
+                    "scope": "heading.4.markdown entity.name.section.markdown, heading.4.markdown punctuation.definition.heading.markdown",
+                    "settings": {
+                        "foreground": "#2fae98",
+                        "fontStyle": "bold"
+                    }
+                },
+                {
+                    "scope": "heading.5.markdown entity.name.section.markdown, heading.5.markdown punctuation.definition.heading.markdown",
+                    "settings": {
+                        "foreground": "#a47cf2",
+                        "fontStyle": "bold"
+                    }
+                },
+                {
+                    "scope": "heading.6.markdown entity.name.section.markdown, heading.6.markdown punctuation.definition.heading.markdown",
+                    "settings": {
+                        "foreground": "#e0609e",
+                        "fontStyle": "bold"
+                    }
+                },
+                {
+                    "scope": "markup.bold",
+                    "settings": {
+                        "fontStyle": "bold"
+                    }
+                },
+                {
+                    "scope": "markup.italic",
+                    "settings": {
+                        "fontStyle": "italic"
+                    }
+                },
+                {
+                    "scope": "markup.inline.raw, markup.fenced_code.block.markdown",
+                    "settings": {
+                        "foreground": "#6a9f4a"
+                    }
+                },
+                {
+                    "scope": "markup.underline.link, string.other.link",
+                    "settings": {
+                        "foreground": "#2fae98"
+                    }
+                },
+                {
+                    "scope": "punctuation.definition.list.begin.markdown, beginning.punctuation.definition.list.markdown",
+                    "settings": {
+                        "foreground": "#e08a3c"
                     }
                 }
             ]
