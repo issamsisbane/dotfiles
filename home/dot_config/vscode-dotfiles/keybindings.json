@@ -169,5 +169,39 @@
         "key": "ctrl+k",
         "command": "selectPrevSuggestion",
         "when": "suggestWidgetMultipleSuggestions && suggestWidgetVisible && textInputFocus"
+    },
+
+    // Raccourcis globaux (marchent partout, pas seulement dans un fichier) : équivalents du leader Espace de nvim
+    {
+        "key": "alt+o",
+        "command": "workbench.action.quickOpen" // Fichiers (Espace Espace)
+    },
+    {
+        "key": "alt+/",
+        "command": "workbench.action.findInFiles" // Grep (Espace /)
+    },
+    {
+        "key": "alt+b",
+        "command": "workbench.action.showAllEditors" // Buffers (Espace f b)
+    },
+    {
+        "key": "alt+r",
+        "command": "workbench.action.openRecent" // Récents (Espace f r)
+    },
+    {
+        "key": "alt+t",
+        "command": "workbench.action.selectTheme" // Thème (Espace f c)
+    },
+    {
+        "key": "alt+d",
+        "command": "foam-vscode.open-daily-note" // Note du jour (Espace n d)
+    },
+    {
+        "key": "alt+n",
+        "command": "foam-vscode.create-note-from-template" // Nouvelle note (Espace n n)
+    },
+    {
+        "key": "alt+m",
+        "command": "markdown.showPreviewToSide" // Aperçu markdown (Espace t m)
     }
 ]
