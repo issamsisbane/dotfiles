@@ -28,7 +28,7 @@
     "alwaysOnTop": false,
     "copyFormatting": "none",
     "copyOnSelect": false,
-    "defaultProfile": "{51855cb2-8cce-5362-8f54-464b92b32386}",
+    "defaultProfile": "{7b1f3a52-6c0e-4d9a-8e21-5f4a9c3b2d10}",
     "keybindings":
     [
         {
@@ -89,11 +89,11 @@
                     "face": "JetBrainsMono Nerd Font Propo",
                     "size": 20
                 },
-                "guid": "{51855cb2-8cce-5362-8f54-464b92b32386}",
+                "commandline": "wsl.exe ~",
+                "guid": "{7b1f3a52-6c0e-4d9a-8e21-5f4a9c3b2d10}",
                 "hidden": false,
                 "name": "WSL",
                 "opacity": 80,
-                "source": "CanonicalGroupLimited.Ubuntu_79rhkp1fndgsc",
                 "tabTitle": "WSL",
                 "useAcrylic": true
             },
@@ -101,17 +101,16 @@
                 "backgroundImage": null,
                 "backgroundImageOpacity": 0.13,
                 "bellStyle": "none",
-                "commandline": "\"C:\\Program Files\\Git\\bin\\bash.exe\" --login -i",
                 "font":
                 {
                     "face": "JetBrainsMono Nerd Font Propo",
                     "size": 20
                 },
-                "guid": "{69f22f4a-cc13-46df-bc9a-4cb7c7415918}",
+                "guid": "{2ece5bfe-50ed-5f3a-ab87-5cd4baafed2b}",
                 "hidden": false,
-                "icon": "C:\\Program Files\\Git\\mingw64\\share\\git\\git-for-windows.ico",
                 "name": "Git Bash",
                 "opacity": 80,
+                "source": "Git",
                 "startingDirectory": "%USERPROFILE%",
                 "tabTitle": "Git Bash",
                 "useAcrylic": true
